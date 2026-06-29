@@ -1,0 +1,718 @@
+[
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Mexico 2 - 0 South Africa. Match played on 11/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. South Korea 2 - 1 Czechia. Match played on 12/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Canada 1 - 1 Bosnia-Herzegovina. Match played on 12/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. United States 4 - 1 Paraguay. Match played on 13/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Qatar 1 - 1 Switzerland. Match played on 13/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Brazil 1 - 1 Morocco. Match played on 13/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Haiti 0 - 1 Scotland. Match played on 14/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Australia 2 - 0 Turkey. Match played on 14/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Germany 7 - 1 Curaçao. Match played on 14/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Netherlands 2 - 2 Japan. Match played on 14/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Ivory Coast 1 - 0 Ecuador. Match played on 14/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Sweden 5 - 1 Tunisia. Match played on 15/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Spain 0 - 0 Cape Verde Islands. Match played on 15/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Belgium 1 - 1 Egypt. Match played on 15/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Saudi Arabia 1 - 1 Uruguay. Match played on 15/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Iran 2 - 2 New Zealand. Match played on 16/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. France 3 - 1 Senegal. Match played on 16/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Iraq 1 - 4 Norway. Match played on 16/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Argentina 3 - 0 Algeria. Match played on 17/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Austria 3 - 1 Jordan. Match played on 17/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Portugal 1 - 1 Congo DR. Match played on 17/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. England 4 - 2 Croatia. Match played on 17/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Ghana 1 - 0 Panama. Match played on 17/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 1. Uzbekistan 1 - 3 Colombia. Match played on 18/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Czechia 1 - 1 South Africa. Match played on 18/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Switzerland 4 - 1 Bosnia-Herzegovina. Match played on 18/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Canada 6 - 0 Qatar. Match played on 18/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Mexico 1 - 0 South Korea. Match played on 19/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. United States 2 - 0 Australia. Match played on 19/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Scotland 0 - 1 Morocco. Match played on 19/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Brazil 3 - 0 Haiti. Match played on 20/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Turkey 0 - 1 Paraguay. Match played on 20/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Netherlands 5 - 1 Sweden. Match played on 20/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Germany 2 - 1 Ivory Coast. Match played on 20/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Ecuador 0 - 0 Curaçao. Match played on 21/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Tunisia 0 - 4 Japan. Match played on 21/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Spain 4 - 0 Saudi Arabia. Match played on 21/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Belgium 0 - 0 Iran. Match played on 21/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Uruguay 2 - 2 Cape Verde Islands. Match played on 21/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. New Zealand 1 - 3 Egypt. Match played on 22/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Argentina 2 - 0 Austria. Match played on 22/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. France 3 - 0 Iraq. Match played on 22/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Norway 3 - 2 Senegal. Match played on 23/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Jordan 1 - 2 Algeria. Match played on 23/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Portugal 5 - 0 Uzbekistan. Match played on 23/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. England 0 - 0 Ghana. Match played on 23/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Panama 0 - 1 Croatia. Match played on 23/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 2. Colombia 1 - 0 Congo DR. Match played on 24/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Switzerland 2 - 1 Canada. Match played on 24/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Bosnia-Herzegovina 3 - 1 Qatar. Match played on 24/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Morocco 4 - 2 Haiti. Match played on 24/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Scotland 0 - 3 Brazil. Match played on 24/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Czechia 0 - 3 Mexico. Match played on 25/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. South Africa 1 - 0 South Korea. Match played on 25/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Ecuador 2 - 1 Germany. Match played on 25/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Curaçao 0 - 2 Ivory Coast. Match played on 25/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Tunisia 1 - 3 Netherlands. Match played on 25/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Japan 1 - 1 Sweden. Match played on 25/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Turkey 3 - 2 United States. Match played on 26/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Paraguay 0 - 0 Australia. Match played on 26/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Norway 1 - 4 France. Match played on 26/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Senegal 5 - 0 Iraq. Match played on 26/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Uruguay 0 - 1 Spain. Match played on 27/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Cape Verde Islands 0 - 0 Saudi Arabia. Match played on 27/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. New Zealand 1 - 5 Belgium. Match played on 27/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Egypt 1 - 1 Iran. Match played on 27/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Panama 0 - 2 England. Match played on 27/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Croatia 2 - 1 Ghana. Match played on 27/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Colombia 0 - 0 Portugal. Match played on 27/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Congo DR 3 - 1 Uzbekistan. Match played on 27/06/2026. Goal details not available. Home win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Jordan 1 - 3 Argentina. Match played on 28/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday 3. Algeria 3 - 3 Austria. Match played on 28/06/2026. Goal details not available. Draw."
+  },
+  {
+    "source": "wc_matches.json_match",
+    "text": "FIFA World Cup, Matchday None. South Africa 0 - 1 Canada. Match played on 28/06/2026. Goal details not available. Away win."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: Mexico. Points: 9. Games played: 3 (won 3, drawn 0, lost 0). Goals for: 6, against: 0, difference: 6."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: South Africa. Points: 4. Games played: 3 (won 1, drawn 1, lost 1). Goals for: 2, against: 3, difference: -1."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: South Korea. Points: 3. Games played: 3 (won 1, drawn 0, lost 2). Goals for: 2, against: 3, difference: -1."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: Czechia. Points: 1. Games played: 3 (won 0, drawn 1, lost 2). Goals for: 2, against: 6, difference: -4."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: Switzerland. Points: 7. Games played: 3 (won 2, drawn 1, lost 0). Goals for: 7, against: 3, difference: 4."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: Canada. Points: 4. Games played: 3 (won 1, drawn 1, lost 1). Goals for: 8, against: 3, difference: 5."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: Bosnia-Herzegovina. Points: 4. Games played: 3 (won 1, drawn 1, lost 1). Goals for: 5, against: 6, difference: -1."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: Qatar. Points: 1. Games played: 3 (won 0, drawn 1, lost 2). Goals for: 2, against: 10, difference: -8."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: Brazil. Points: 7. Games played: 3 (won 2, drawn 1, lost 0). Goals for: 7, against: 1, difference: 6."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: Morocco. Points: 7. Games played: 3 (won 2, drawn 1, lost 0). Goals for: 6, against: 3, difference: 3."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: Scotland. Points: 3. Games played: 3 (won 1, drawn 0, lost 2). Goals for: 1, against: 4, difference: -3."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: Haiti. Points: 0. Games played: 3 (won 0, drawn 0, lost 3). Goals for: 2, against: 8, difference: -6."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: United States. Points: 6. Games played: 3 (won 2, drawn 0, lost 1). Goals for: 8, against: 4, difference: 4."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: Australia. Points: 4. Games played: 3 (won 1, drawn 1, lost 1). Goals for: 2, against: 2, difference: 0."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: Paraguay. Points: 4. Games played: 3 (won 1, drawn 1, lost 1). Goals for: 2, against: 4, difference: -2."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: Turkey. Points: 3. Games played: 3 (won 1, drawn 0, lost 2). Goals for: 3, against: 5, difference: -2."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: Germany. Points: 6. Games played: 3 (won 2, drawn 0, lost 1). Goals for: 10, against: 4, difference: 6."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: Ivory Coast. Points: 6. Games played: 3 (won 2, drawn 0, lost 1). Goals for: 4, against: 2, difference: 2."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: Ecuador. Points: 4. Games played: 3 (won 1, drawn 1, lost 1). Goals for: 2, against: 2, difference: 0."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: Curaçao. Points: 1. Games played: 3 (won 0, drawn 1, lost 2). Goals for: 1, against: 9, difference: -8."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: Netherlands. Points: 7. Games played: 3 (won 2, drawn 1, lost 0). Goals for: 10, against: 4, difference: 6."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: Japan. Points: 5. Games played: 3 (won 1, drawn 2, lost 0). Goals for: 7, against: 3, difference: 4."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: Sweden. Points: 4. Games played: 3 (won 1, drawn 1, lost 1). Goals for: 7, against: 7, difference: 0."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: Tunisia. Points: 0. Games played: 3 (won 0, drawn 0, lost 3). Goals for: 2, against: 12, difference: -10."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: Belgium. Points: 5. Games played: 3 (won 1, drawn 2, lost 0). Goals for: 6, against: 2, difference: 4."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: Egypt. Points: 5. Games played: 3 (won 1, drawn 2, lost 0). Goals for: 5, against: 3, difference: 2."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: Iran. Points: 3. Games played: 3 (won 0, drawn 3, lost 0). Goals for: 3, against: 3, difference: 0."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: New Zealand. Points: 1. Games played: 3 (won 0, drawn 1, lost 2). Goals for: 4, against: 10, difference: -6."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: Spain. Points: 7. Games played: 3 (won 2, drawn 1, lost 0). Goals for: 5, against: 0, difference: 5."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: Cape Verde Islands. Points: 3. Games played: 3 (won 0, drawn 3, lost 0). Goals for: 2, against: 2, difference: 0."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: Uruguay. Points: 2. Games played: 3 (won 0, drawn 2, lost 1). Goals for: 3, against: 4, difference: -1."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: Saudi Arabia. Points: 2. Games played: 3 (won 0, drawn 2, lost 1). Goals for: 1, against: 5, difference: -4."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: France. Points: 9. Games played: 3 (won 3, drawn 0, lost 0). Goals for: 10, against: 2, difference: 8."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: Norway. Points: 6. Games played: 3 (won 2, drawn 0, lost 1). Goals for: 8, against: 7, difference: 1."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: Senegal. Points: 3. Games played: 3 (won 1, drawn 0, lost 2). Goals for: 8, against: 6, difference: 2."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: Iraq. Points: 0. Games played: 3 (won 0, drawn 0, lost 3). Goals for: 1, against: 12, difference: -11."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: Argentina. Points: 9. Games played: 3 (won 3, drawn 0, lost 0). Goals for: 8, against: 1, difference: 7."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: Austria. Points: 4. Games played: 3 (won 1, drawn 1, lost 1). Goals for: 6, against: 6, difference: 0."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: Algeria. Points: 4. Games played: 3 (won 1, drawn 1, lost 1). Goals for: 5, against: 7, difference: -2."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: Jordan. Points: 0. Games played: 3 (won 0, drawn 0, lost 3). Goals for: 3, against: 8, difference: -5."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: Colombia. Points: 7. Games played: 3 (won 2, drawn 1, lost 0). Goals for: 4, against: 1, difference: 3."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: Portugal. Points: 5. Games played: 3 (won 1, drawn 2, lost 0). Goals for: 6, against: 1, difference: 5."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: Congo DR. Points: 4. Games played: 3 (won 1, drawn 1, lost 1). Goals for: 4, against: 3, difference: 1."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: Uzbekistan. Points: 0. Games played: 3 (won 0, drawn 0, lost 3). Goals for: 2, against: 11, difference: -9."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 1: England. Points: 7. Games played: 3 (won 2, drawn 1, lost 0). Goals for: 6, against: 2, difference: 4."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 2: Croatia. Points: 6. Games played: 3 (won 2, drawn 0, lost 1). Goals for: 5, against: 5, difference: 0."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 3: Ghana. Points: 4. Games played: 3 (won 1, drawn 1, lost 1). Goals for: 2, against: 2, difference: 0."
+  },
+  {
+    "source": "wc_standing",
+    "text": "FIFA World Cup — Position 4: Panama. Points: 0. Games played: 3 (won 0, drawn 0, lost 3). Goals for: 0, against: 4, difference: -4."
+  },
+  {
+    "source": "wc_scorer",
+    "text": "FIFA World Cup Top Scorer: Lionel Messi (Argentina). Goals: 6. Assists: None. Games played: 3."
+  },
+  {
+    "source": "wc_scorer",
+    "text": "FIFA World Cup Top Scorer: Vinicius Junior (Brazil). Goals: 4. Assists: 1. Games played: 3."
+  },
+  {
+    "source": "wc_scorer",
+    "text": "FIFA World Cup Top Scorer: Kylian Mbappé (France). Goals: 4. Assists: 2. Games played: 3."
+  },
+  {
+    "source": "wc_scorer",
+    "text": "FIFA World Cup Top Scorer: Erling Haaland (Norway). Goals: 4. Assists: None. Games played: 3."
+  },
+  {
+    "source": "wc_scorer",
+    "text": "FIFA World Cup Top Scorer: Ousmane Dembélé (France). Goals: 4. Assists: 1. Games played: 3."
+  },
+  {
+    "source": "wc_scorer",
+    "text": "FIFA World Cup Top Scorer: Ismael Saibari (Morocco). Goals: 3. Assists: None. Games played: 3."
+  },
+  {
+    "source": "wc_scorer",
+    "text": "FIFA World Cup Top Scorer: Deniz Undav (Germany). Goals: 3. Assists: 2. Games played: 3."
+  },
+  {
+    "source": "wc_scorer",
+    "text": "FIFA World Cup Top Scorer: Elijah Just (New Zealand). Goals: 3. Assists: None. Games played: 3."
+  },
+  {
+    "source": "wc_scorer",
+    "text": "FIFA World Cup Top Scorer: Yoane Wissa (Congo DR). Goals: 3. Assists: None. Games played: 2."
+  },
+  {
+    "source": "wc_scorer",
+    "text": "FIFA World Cup Top Scorer: Harry Kane (England). Goals: 3. Assists: None. Games played: 3."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Uruguay. short name: Uruguay; area: Uruguay; club colors: Sky Blue / White / Black."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Germany. short name: Germany; area: Germany; club colors: White / Black."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Spain. short name: Spain; area: Spain; club colors: Red / Blue / Yellow."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Paraguay. short name: Paraguay; area: Paraguay; club colors: Red / White / Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Argentina. short name: Argentina; area: Argentina; club colors: Sky Blue / White / Black."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Ghana. short name: Ghana; area: Ghana; club colors: White / Black."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Brazil. short name: Brazil; area: Brazil; club colors: Yellow / Green / Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Portugal. short name: Portugal; area: Portugal; club colors: Red / Green."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Japan. short name: Japan; area: Japan; club colors: Blue / White."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Mexico. short name: Mexico; area: Mexico; club colors: Green / White / Red."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: England. short name: England; area: England; club colors: White / Red / Navy Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: United States. short name: USA; area: United States; club colors: White / Navy Blue / Red."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: South Korea. short name: Korea Republic; area: South Korea; club colors: Red / White / Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: France. short name: France; area: France; club colors: Blue / White / Red."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: South Africa. short name: South Africa; area: South Africa; club colors: Gold / Green / Black."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Algeria. short name: Algeria; area: Algeria; club colors: White / Green."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Australia. short name: Australia; area: Australia; club colors: Gold / Green."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: New Zealand. short name: New Zealand; area: New Zealand; club colors: White / Black."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Switzerland. short name: Switzerland; area: Switzerland; club colors: Red / White."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Ecuador. short name: Ecuador; area: Ecuador; club colors: Yellow / Blue / Red."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Sweden. short name: Sweden; area: Sweden; club colors: Yellow / Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Czechia. short name: Czechia; area: Czech Republic; club colors: Red / White / Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Croatia. short name: Croatia; area: Croatia; club colors: Red / White / Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Saudi Arabia. short name: Saudi Arabia; area: Saudi Arabia; club colors: White / Green."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Tunisia. short name: Tunisia; area: Tunisia; club colors: White / Red."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Turkey. short name: Turkey; area: Turkey; club colors: Red / White."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Senegal. short name: Senegal; area: Senegal; club colors: White / Green."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Belgium. short name: Belgium; area: Belgium; club colors: Red / Black / Yellow."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Morocco. short name: Morocco; area: Morocco; club colors: Red / Green."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Austria. short name: Austria; area: Austria; club colors: Red / White / Black."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Colombia. short name: Colombia; area: Colombia; club colors: Yellow / Red / Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Egypt. short name: Egypt; area: Egypt; club colors: Red / White / Black."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Canada. short name: Canada; area: Canada."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Haiti. short name: Haiti; area: Haiti; club colors: Blue / White / Red."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Iran. short name: Iran; area: Iran; club colors: White / Green / Red."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Bosnia-Herzegovina. short name: Bosnia-H.; area: Bosnia and Herzegovina; club colors: White / Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Panama. short name: Panama; area: Panama; club colors: Red / White / Navy Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Cape Verde Islands. short name: Cape Verde; area: Cape Verde Islands; club colors: Blue / White / Red."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Congo DR. short name: Congo DR; area: Congo DR; club colors: Blue / Yellow / Red."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Ivory Coast. short name: Ivory Coast; area: Ivory Coast; club colors: Orange / Green / White."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Qatar. short name: Qatar; area: Qatar; club colors: Maroon / White."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Jordan. short name: Jordan; area: Jordan; club colors: Red / White."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Iraq. short name: Iraq; area: Iraq; club colors: White / Green."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Uzbekistan. short name: Uzbekistan; area: Uzbekistan; club colors: White / Blue / Green."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Netherlands. short name: Netherlands; area: Netherlands; club colors: Orange / White / Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Norway. short name: Norway; area: Norway; club colors: Red / White / Navy Blue."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Scotland. short name: Scotland; area: Scotland; club colors: Navy Blue / White."
+  },
+  {
+    "source": "wc_team",
+    "text": "World Cup team: Curaçao. short name: Curaçao; area: Curaçao."
+  }
+]
